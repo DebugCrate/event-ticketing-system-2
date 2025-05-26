@@ -5340,7 +5340,7 @@ __metadata:
     typescript: ^5
     use-clipboard-copy: ^0.2.0
     uuid: ^10.0.0
-    zod: ^3.23.8
+    zod: ^3.25.28
   languageName: unknown
   linkType: soft
 
@@ -31233,10 +31233,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:^3.23.8":
-  version: 3.23.8
-  resolution: "zod@npm:3.23.8"
-  checksum: 15949ff82118f59c893dacd9d3c766d02b6fa2e71cf474d5aa888570c469dbf5446ac5ad562bb035bf7ac9650da94f290655c194f4a6de3e766f43febd432c5c
+"zod@npm:^3.25.28":
+  version: 3.25.28
+  resolution: "zod@npm:3.25.28"
+  checksum: 14ee96fb475e2096300348f5ba2bb6a1f17586567ac32e26599766850a2d58bab31f95e2b264db79e753bdab0f251b61f0ef25fe8a2e55a06a661066aed467f4
   languageName: node
   linkType: hard
 
